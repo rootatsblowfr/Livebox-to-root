@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Local script outputs and backups
+livebox-root-output/
+out/
+*.bin
+*.tar
+*.xml
+*.cfg
+*.key
+*.pem
+lb_root_key
+lb_root_key.pub
+known_hosts
+*.log
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
