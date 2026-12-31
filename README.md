@@ -249,6 +249,7 @@ pip install pycryptodome
 Livebox-to-root/
   README.md
   LICENSE
+  NOTICE
   requirements.txt
   .gitignore
   scripts/
@@ -293,9 +294,19 @@ Les fichiers ajoutés dans l'overlay disparaissent aussi après une
 réinitialisation usine ou une restauration réussie du firmware, mais pas après
 un simple redémarrage.
 
-## Licence
+## Licence et attribution
 
-MIT. Voir [LICENSE](LICENSE).
+Ce dépôt est publié sous licence **Creative Commons Attribution 4.0
+International (CC BY 4.0)**. Voir [LICENSE](LICENSE) et [NOTICE](NOTICE).
+
+Cette licence oblige à créditer l'auteur lors de toute réutilisation, copie,
+modification ou redistribution :
+
+- nom à créditer : **rootatsblowfr** ;
+- lien vers la source :
+  https://github.com/rootatsblowfr/Livebox-to-root ;
+- indiquer si des modifications ont été apportées ;
+- conserver une référence à la licence CC BY 4.0.
 
 Ce dépôt est fourni à titre éducatif pour l'administration de vos propres
 appareils. N'utilisez pas cette technique sur un appareil qui ne vous
